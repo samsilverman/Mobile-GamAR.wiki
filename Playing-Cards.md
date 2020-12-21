@@ -85,4 +85,5 @@ If touched with the hand toolbar, a chip supports the following manipulation mod
 To orient oneself in the game environment, indicators have been set up. There exist two dummy bots that move around the outside of the game area. This is to mimic functionality as if there were other players. These bots are highlighted both on a minimap and with off-screen indicators.
 
 ![Minimap](https://github.com/samsilverman/Mobile-GamAR/blob/master/Misc/Images/minimap.png)
+
 ![Bot](https://github.com/samsilverman/Mobile-GamAR/blob/master/Misc/Images/bot.png)
