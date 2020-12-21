@@ -1,1 +1,1 @@
-# Home
+# Mobile GamAR Documentation
