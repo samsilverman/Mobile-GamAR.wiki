@@ -3,11 +3,13 @@ The main menu of Mobile GamAR allows users to
 * Obtain information about the application.
 * Start the supported games.
 
-![Main Menu](https://github.com/samsilverman/Mobile-GamAR/blob/master/Misc/Images/threed_mockup-9.png)
+![Main Menu](https://github.com/samsilverman/Mobile-GamAR/blob/master/Misc/Images/main-menu.png)
 
 ### Games Window
 
 The Games window allows you to pick which supported game to play.
+
+![Games Menu](https://github.com/samsilverman/Mobile-GamAR/blob/master/Misc/Images/games.png)
 
 _IMAGE_
 
